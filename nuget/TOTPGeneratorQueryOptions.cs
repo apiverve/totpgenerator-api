@@ -11,7 +11,7 @@ namespace APIVerve.API.TOTPGenerator
     public class TOTPGeneratorQueryOptions
     {
         /// <summary>
-        /// Base32-encoded shared secret
+        /// Base32-encoded shared secret, or a whole otpauth://totp/ URI (its secret, digits, period and algorithm are used unless sent separately)
         /// </summary>
         [JsonProperty("secret")]
         public string Secret { get; set; }
