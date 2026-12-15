@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/totpgenerator?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [secret] (required) - Base32-encoded shared secret
+/// * [secret] (required) - Base32-encoded shared secret, or a whole otpauth://totp/ URI (its secret, digits, period and algorithm are used unless sent separately)
 /// * [digits] - Number of digits in token [min: 6, max: 8]
 /// * [period] - Time period in seconds [min: 1, max: 300]
 /// * [algorithm] - HMAC algorithm: SHA1 (default, what most authenticator apps use), SHA256 or SHA512
