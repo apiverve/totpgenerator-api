@@ -64,7 +64,10 @@ paths:
               properties:
                 secret:
                   type: string
-                  description: Base32-encoded shared secret
+                  description: >-
+                    Base32-encoded shared secret, or a whole otpauth://totp/ URI
+                    (its secret, digits, period and algorithm are used unless
+                    sent separately)
                 digits:
                   type: integer
                   description: Number of digits in token
